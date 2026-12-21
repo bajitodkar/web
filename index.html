@@ -48,23 +48,73 @@ section{padding:94px 0}.section-head{max-width:710px}.section-head h2{font-size:
 <section class="services" id="services"><div class="wrap"><div class="section-head"><div class="eyebrow">Capabilities</div><h2>What we bring to the table.</h2><p>A multidisciplinary approach across education, workforce solutions and technology services.</p></div><div class="service-grid"><div class="service"><div class="symbol">◈</div><h3>Academic coaching</h3><p>Science learning support and competitive examination preparation.</p></div><div class="service"><div class="symbol">⌘</div><h3>Technology training</h3><p>IT skill development across Linux, cloud and DevOps technologies.</p></div><div class="service"><div class="symbol">◎</div><h3>Recruitment & staffing</h3><p>Hiring support for technical and non-technical workforce needs.</p></div><div class="service"><div class="symbol">☁</div><h3>Cloud infrastructure</h3><p>Cloud environments, infrastructure administration and operations.</p></div><div class="service"><div class="symbol">↗</div><h3>DevOps & automation</h3><p>Automation practices and delivery workflows for technology teams.</p></div><div class="service"><div class="symbol">▦</div><h3>IT consulting</h3><p>Technology guidance and project support aligned to business needs.</p></div></div></div></section>
 <section class="contact-section" id="contact"><div class="wrap contact-layout"><div class="contact-copy"><div class="eyebrow">Start a conversation</div><h2>Tell us what you want to achieve.</h2><p>Share your requirement. Our team will review your enquiry and get back to you.</p><div class="contact-list"><div class="contact-item"><span>Email</span><a href="mailto:connect@push2prod.co.in">connect@push2prod.co.in</a></div><div class="contact-item"><span>Phone</span><a href="tel:+918390598363">+91 8390598363</a></div><div class="contact-item"><span>Location</span><strong>548, Vinayak Nivas, Beed, Maharashtra, India</strong></div></div></div>
 <form class="contact-form" id="enquiryForm">
-<div class="form-heading"><h3>Submit an enquiry</h3><p>Fields marked * are required. Your details are used to respond to this enquiry.</p></div>
-<div class="form-grid">
-<div class="field"><label for="name">Full name *</label><input id="name" name="name" autocomplete="name" maxlength="100" required placeholder="Your full name"></div>
-<div class="field"><label for="email">Email address *</label><input id="email" name="email" type="email" autocomplete="email" maxlength="150" required placeholder="you@example.com"></div>
-<div class="field"><label for="phone">Mobile number *</label><input id="phone" name="phone" type="tel" autocomplete="tel" maxlength="20" required placeholder="+91 98765 43210"></div>
-<div class="field"><label for="organization">Organization / Institution</label><input id="organization" name="organization" maxlength="150" placeholder="Company, college or school"></div>
-<div class="field"><label for="interest">Enquiry category *</label><select id="interest" name="interest" required><option value="">Select a division</option><option>Science – Academic coaching</option><option>Tech – IT training</option><option>Talent – Recruitment or staffing</option><option>Digital – IT project or consulting</option><option>General enquiry</option></select></div>
-<div class="field"><label for="contactMethod">Preferred contact method</label><select id="contactMethod" name="contactMethod"><option>Email</option><option>Phone</option><option>WhatsApp</option></select></div>
-<div class="field full"><label for="subject">Subject</label><input id="subject" name="subject" maxlength="160" placeholder="Brief subject of your enquiry"></div>
-<div class="field full"><label for="message">How can we help? *</label><textarea id="message" name="message" maxlength="3000" required placeholder="Describe your requirement, expected timeline or any other relevant details..."></textarea><small>Maximum 3,000 characters.</small></div>
-</div>
-<div class="hp" aria-hidden="true"><label>Leave this field empty<input name="website" tabindex="-1" autocomplete="off"></label></div>
-<label class="consent"><input type="checkbox" name="consent" required><span>I agree that Push2Prod Technologies may use these details to respond to my enquiry. *</span></label>
-<div class="submit-row"><button class="submit-btn" id="submitBtn" type="submit">Submit enquiry ↗</button><span style="font-size:.75rem;color:#7c8798">Secure enquiry submission</span></div>
-<p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
-<p class="privacy-note">Please do not submit passwords, payment information or other sensitive personal data.</p>
-</form></div></section>
+  <div class="form-heading">
+    <h3>Submit an enquiry</h3>
+    <p>Fields marked * are required. Your details are used to respond to this enquiry.</p>
+  </div>
+ <div class="form-grid">
+    <div class="field">
+      <label for="name">Full name *</label>
+      <input id="name" name="name" autocomplete="name" maxlength="100" required placeholder="Your full name">
+    </div>
+ <div class="field">
+      <label for="email">Email address *</label>
+      <input id="email" name="email" type="email" autocomplete="email" maxlength="150" required placeholder="you@example.com">
+    </div>
+
+    <div class="field">
+      <label for="phone">Mobile number *</label>
+      <input id="phone" name="phone" type="tel" autocomplete="tel" maxlength="20" required placeholder="+91 98765 43210">
+    </div>
+ <div class="field">
+      <label for="organization">Organization / Institution</label>
+      <input id="organization" name="organization" maxlength="150" placeholder="Company, college or school">
+    </div>
+  <div class="field">
+      <label for="interest">Enquiry category *</label>
+      <select id="interest" name="interest" required>
+        <option value="">Select a division</option>
+        <option>Science – Academic coaching</option>
+        <option>Tech – IT training</option>
+        <option>Talent – Recruitment or staffing</option>
+        <option>Digital – IT project or consulting</option>
+        <option>General enquiry</option>
+      </select>
+    </div>
+  <div class="field">
+      <label for="contactMethod">Preferred contact method</label>
+      <select id="contactMethod" name="contactMethod">
+        <option>Email</option>
+        <option>Phone</option>
+        <option>WhatsApp</option>
+      </select>
+    </div>
+ <div class="field full">
+      <label for="subject">Subject</label>
+      <input id="subject" name="subject" maxlength="160" placeholder="Brief subject of your enquiry">
+    </div>
+  <div class="field full">
+      <label for="message">How can we help? *</label>
+      <textarea id="message" name="message" maxlength="3000" required placeholder="Describe your requirement, expected timeline or any other relevant details..."></textarea>
+      <small>Maximum 3,000 characters.</small>
+    </div>
+  </div>
+  <div class="hp" aria-hidden="true">
+    <label>Leave this field empty
+      <input name="website" tabindex="-1" autocomplete="off">
+    </label>
+  </div>
+  <label class="consent">
+    <input type="checkbox" name="consent" required>
+    <span>I agree that Push2Prod Technologies may use these details to respond to my enquiry. *</span>
+  </label>
+ <div class="submit-row">
+    <button class="submit-btn" id="submitBtn" type="submit">Submit enquiry ↗</button>
+    <span style="font-size:.75rem;color:#7c8798">Secure enquiry submission</span>
+  </div>
+ <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+  <p class="privacy-note">Please do not submit passwords, payment information or other sensitive personal data.</p>
+</form>  
 </main>
 <footer class="footer"><div class="wrap"><div class="footer-main"><div class="footer-brand"><a class="brand" href="#home"><span class="brandmark">&gt;_</span><span>Push<b>2</b>Prod</span></a><p>From classroom to production. Connecting education, technology, talent and digital delivery through one integrated ecosystem.</p></div><div><h4>Explore</h4><div class="footer-links"><a href="#divisions">Our divisions</a><a href="#approach">Our approach</a><a href="#about">About us</a><a href="#services">Capabilities</a></div></div><div><h4>Get in touch</h4><div class="footer-links"><a href="mailto:info@push2prod.com">info@push2prod.com</a><a href="tel:+918390598363">+91 8390598363</a><a href="#contact">Send an enquiry</a></div></div></div><div class="copyright"><span>© <span id="year"></span> Push2Prod Technologies. All rights reserved.</span><span>Learn. Build. Connect. Deliver.</span></div></div></footer>
 <script>
